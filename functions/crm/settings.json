@@ -1,0 +1,12 @@
+{
+  "zone": "Europe/London",
+  "countryCode": "44",
+  "currency": "GBP",
+  "stages": [
+    { "id": "new", "name": "New" },
+    { "id": "talking", "name": "Talking" },
+    { "id": "offer", "name": "Offer sent" },
+    { "id": "won", "name": "Won", "closed": true },
+    { "id": "lost", "name": "Lost", "closed": true }
+  ]
+}
