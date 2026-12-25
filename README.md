@@ -1,8 +1,10 @@
 # Simple CRM on Catalyst by Zoho
 
-This is a simple CRM for a small team that runs as one serverless function on [Catalyst by Zoho](https://catalyst.zoho.com/). It has contacts with a timeline of notes and calls, deals in stages, a "today" list of follow-ups, search, and CSV import and export that finds duplicates by email or phone.
+This is a simple CRM for a small team that runs as one function on [Catalyst by Zoho](https://catalyst.zoho.com/). It has contacts with a timeline of notes and calls, deals in stages, a "today" list of follow-ups, search, and CSV import and export that finds duplicates by email or phone.
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
+
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
 
 ```text
 browser or script
